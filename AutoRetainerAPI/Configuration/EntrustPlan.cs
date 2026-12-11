@@ -11,8 +11,10 @@ public class EntrustPlan
     public bool DuplicatesMultiStack = false;
     public List<EntrustCategoryConfiguration> EntrustCategories = [];
     public List<uint> EntrustItems = [];
+    public List<uint> ExcludeItems = [];
     public Dictionary<uint, int> EntrustItemsAmountToKeep = [];
     public bool AllowEntrustFromArmory = false;
     public bool ManualPlan = false;
+    public bool Forced = false;
     public bool ExcludeProtected = false;
 }
